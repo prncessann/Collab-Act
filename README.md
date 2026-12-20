@@ -1,7 +1,7 @@
 # Collab-Act
 
-#Activity in SAD
-#Partner:
+Activity in SAD
+Partner:
 Delos Reyes, Princess Ann
 Macawile, Ariyhanna
-#Section: BSIS3A
+Section: BSIS3A
